@@ -1,0 +1,12 @@
+appellent:nomme
+appelle:nomme
+nomment:nomme
+s:se
+la:le
+l:le
+les:le
+monaie:monnaie
+peinte:peint
+invention:inventé
+créateur:inventé
+inventeur:inventé
